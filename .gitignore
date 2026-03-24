@@ -1,0 +1,24 @@
+# ── Generated output files ────────────────────────────────────────────────────
+# These are rebuilt by the scripts and should not be committed.
+**/consolidated-transactions.csv
+**/profit-and-loss.xlsx
+**/review-*.csv
+
+# ── Real financial data ───────────────────────────────────────────────────────
+# The files below are committed as sample data in this repo.
+# If you replace them with your own real data, uncomment these lines
+# so your actual transactions and income records are never committed.
+#
+# **/bofa-transactions/bankofamerica-*.csv
+# **/fidelity-transactions/fidelity-*.csv
+# **/payee-classifications.csv
+# **/transaction-overrides.csv
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+.vscode/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo

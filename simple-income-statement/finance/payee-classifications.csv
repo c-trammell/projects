@@ -1,0 +1,44 @@
+Payee,Category,Include,Notes
+BA Electronic Payment,Exclude - Card Payment,FALSE,Monthly credit card payment — not an expense
+Fraud Dispute,Exclude - Credit/Refund,FALSE,Fraud reversal — original charge excluded
+Adobe,Software & Subscriptions,TRUE,Creative Cloud subscription
+OpenAI,Software & Subscriptions,TRUE,ChatGPT Plus subscription
+Anthropic,Software & Subscriptions,TRUE,Claude Pro subscription
+Zoom,Software & Subscriptions,TRUE,Video conferencing
+Dropbox,Software & Subscriptions,TRUE,Cloud storage
+YouTube Premium,Software & Subscriptions,TRUE,YouTube Premium
+NY Times,Software & Subscriptions,TRUE,Digital news subscription
+Vistaprint,Marketing & Printing,TRUE,Marketing materials and business cards
+FedEx Office,Marketing & Printing,TRUE,Printing and document services
+UPS Store,Marketing & Printing,TRUE,Shipping and printing
+Best Buy,Office Equipment,TRUE,Electronics and equipment — Section 179
+Amazon,Office & Supplies,TRUE,Office supplies and consumables
+Costco,Office & Supplies,TRUE,Bulk office and business supplies
+Food Service Direct,Office & Supplies,TRUE,Business supplies
+TDS Telecom,Utilities,TRUE,Home office internet
+Republic Services,Utilities,TRUE,Waste collection
+CityNet Broadband,Utilities,TRUE,Business internet service
+Delta Air,Travel,TRUE,Airfare — client site visits
+Alaska Air,Travel,TRUE,Airfare — client site visits
+United Airlines,Travel,TRUE,Airfare — client site visits
+Marriott,Travel,TRUE,Hotel — client site travel
+Uber,Travel,TRUE,Ground transportation — client travel
+Metro Airport Parking,Travel,TRUE,Airport parking — client travel
+Inflight WiFi,Travel,TRUE,Inflight WiFi — business use
+Expedia,Travel,TRUE,Travel booking
+Starbucks,Meals & Entertainment,TRUE,Business coffee meetings
+Harbor Grille,Meals & Entertainment,TRUE,Client business meals
+Mesa Kitchen,Meals & Entertainment,TRUE,Business meals
+Riverside Cafe,Meals & Entertainment,TRUE,Business meals
+Jordan Mills - Contractor,Contract Labor,TRUE,Marketing contractor — monthly payments
+Contractor Payment Fee,Contract Labor,TRUE,Venmo transaction fee on contractor payments
+Yearli.com,Professional Services,TRUE,1099 filing service
+Target,Exclude - Personal,FALSE,Personal purchases on business card
+Walgreens,Exclude - Personal,FALSE,Personal purchases on business card
+Walmart,Exclude - Personal,FALSE,Personal purchases on business card
+Home Depot,Exclude - Personal,FALSE,Personal home improvement purchases
+McDonald's,Exclude - Personal,FALSE,Personal meals
+Chick-fil-A,Exclude - Personal,FALSE,Personal meals
+DoorDash,Exclude - Personal,FALSE,Personal food delivery
+Venmo Personal Payment,Exclude - Personal,FALSE,Personal Venmo payments (non-contractor)
+Uber Eats,Exclude - Personal,FALSE,Personal food delivery
